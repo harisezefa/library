@@ -78,11 +78,79 @@ npm install
 ```
 3. Sunucuyu başlatın:
 ```powershell
+npm start
+```
+   veya
+```powershell
 node app.js
 ```
 4. Tarayıcıda açın: `http://localhost:3000`
 
-## 9. Geliştirme Önerileri ve Yol Haritası
+## 9. GitHub'a Yükleme Talimatları
+
+Projenizi GitHub'a yüklemek için aşağıdaki adımları izleyin:
+
+### 1. GitHub Hesabı Oluşturun
+- Eğer hesabınız yoksa [github.com](https://github.com) adresinde hesap açın.
+
+### 2. Yeni Repository Oluşturun
+- GitHub'da sağ üst köşedeki **`+`** işaretine tıklayın.
+- **`New repository`** seçeneğini seçin.
+- Repository adını belirleyin (ör: `wtp-final-project`)
+- Açıklama ekleyin (opsiyonel)
+- **`Create repository`** butonuna tıklayın.
+
+### 3. Yerel Repository'i GitHub'a Bağlayın
+
+GitHub tarafından size sağlanacak komutları kullanın (veya aşağıdaki örneği uyarlayın):
+
+```powershell
+cd "C:\Users\boxhu\OneDrive\Desktop\wtp_final_proje"
+
+# GitHub'daki repository'ye uzak bağlantı ekleyin
+git remote add origin https://github.com/<USERNAME>/<REPOSITORY-ADI>.git
+
+# Branch adını main olarak değiştirin
+git branch -M main
+
+# Kodları GitHub'a gönderin
+git push -u origin main
+```
+
+**Not:** `<USERNAME>` ve `<REPOSITORY-ADI>` değerlerini kendi GitHub bilgilerinizle değiştirin.
+
+### 4. Sonraki Güncellemeler
+Projenize değişiklik yaptıktan sonra:
+
+```powershell
+git add .
+git commit -m "Açıklayıcı mesaj yazın"
+git push origin main
+```
+
+## 10. Git Komutları Hızlı Referans
+
+```powershell
+# Mevcut durumu kontrol et
+git status
+
+# Değişiklikleri stage et
+git add .
+
+# Commit oluştur
+git commit -m "Mesaj"
+
+# GitHub'a gönder
+git push origin main
+
+# GitHub'dan çek
+git pull origin main
+
+# Commit geçmişini görüntüle
+git log --oneline
+```
+
+## 11. Geliştirme Önerileri ve Yol Haritası
 
 1. **Kalıcı Veri**: Basit bir veritabanı entegrasyonu (MongoDB / SQLite / PostgreSQL) ve REST API uç noktaları ekleyin.
 2. **Kimlik Doğrulama**: Express oturumları, JWT veya OAuth tabanlı kimlik doğrulama mekanizmaları uygulayın.
@@ -90,7 +158,7 @@ node app.js
 4. **Uluslararasılaştırma (i18n)**: Çoklu dil desteği için i18n altyapısı kurun.
 5. **Test ve CI**: Birim testleri (Jest / Mocha) ve otomatik CI işler (GitHub Actions) ekleyin.
 
-## 10. Sonuç
+## 12. Sonuç
 
 Bu proje, eğitimsel ve prototip amaçlı bir web uygulaması için sağlam bir temel sunmaktadır. UI/UX iyileştirmeleri sayesinde görsel olarak modern bir görünüm kazandırılmıştır; ancak üretim seviyesine taşımak için veri kalıcılığı, güvenlik ve test altyapıları gibi ek geliştirmeler gereklidir.
 
