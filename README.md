@@ -1,8 +1,8 @@
-# WTP Final Proje — Proje Raporu
+# Library — Proje Raporu
 
 ## 1. Proje Amacı
 
-Bu projenin temel amacı, Node.js ve Express kullanarak statik/dinamik içerikli bir web arayüzü sağlamak, kullanıcıların basit CRUD (Create, Read, Update, Delete) işlemlerini tarayıcı üzerinde gerçekleştirebildiği ve kurumsal görünümlü bir ön yüz sunmaktır. Proje eğitimsel amaçlıdır ve küçük ölçekli uygulama senaryoları için örnek teşkil eder.
+Bu projenin temel amacı, Node.js ve Express kullanarak kütüphane yönetim sistemi sunan bir web arayüzü sağlamak, kullanıcıların basit CRUD (Create, Read, Update, Delete) işlemlerini tarayıcı üzerinde gerçekleştirebildiği ve kurumsal görünümlü bir ön yüz sunmaktır. Proje eğitimsel amaçlıdır ve küçük ölçekli uygulama senaryoları için örnek teşkil eder.
 
 ## 2. Kullanılan Teknolojiler
 
@@ -96,7 +96,7 @@ Projenizi GitHub'a yüklemek için aşağıdaki adımları izleyin:
 ### 2. Yeni Repository Oluşturun
 - GitHub'da sağ üst köşedeki **`+`** işaretine tıklayın.
 - **`New repository`** seçeneğini seçin.
-- Repository adını belirleyin (ör: `wtp-final-project`)
+- Repository adını belirleyin (ör: `library`)
 - Açıklama ekleyin (opsiyonel)
 - **`Create repository`** butonuna tıklayın.
 

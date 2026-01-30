@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ana Sayfa</title>
+    <title>Library - Ana Sayfa</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -11,7 +11,7 @@
     <!-- Navigation Bar -->
     <nav class="navbar navbar-expand-lg navbar-dark mb-4">
         <div class="container">
-            <a class="navbar-brand" href="/">PROJE</a>
+            <a class="navbar-brand" href="/">LIBRARY</a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                 <span class="navbar-toggler-icon"></span>
             </button>
@@ -31,22 +31,22 @@
     <div class="container mt-5 mb-5">
         <!-- Welcome Section -->
         <div class="card p-5 mb-5 text-center">
-            <h1 class="mb-3">Hoş Geldiniz</h1>
+            <h1 class="mb-3">Kütüphane Yönetim Sistemi</h1>
             <p class="lead" style="color: #666;">
-                Modern ve kullanıcı dostu bir platform ile verilerinizi yönetin
+                Kitap ve koleksiyonlarınızı kolayca yönetin
             </p>
         </div>
 
         <!-- CRUD Section -->
         <div class="card p-4 shadow-lg mb-5">
-            <h3 class="mb-4">Veri Yönetimi (CRUD)</h3>
+            <h3 class="mb-4">Kitap Yönetimi</h3>
             <div class="input-group mb-3">
-                <input type="text" id="itemInput" class="form-control" placeholder="Bir şey yazın..." onkeypress="if(event.key=='Enter') addItem()">
-                <button class="btn btn-primary" onclick="addItem()">Ekle</button>
+                <input type="text" id="itemInput" class="form-control" placeholder="Kitap adı yazın..." onkeypress="if(event.key=='Enter') addItem()">
+                <button class="btn btn-primary" onclick="addItem()">Kitap Ekle</button>
             </div>
             <div id="itemList" class="list-group"></div>
             <div id="emptyMessage" class="text-center text-muted mt-3" style="display: none;">
-                <p>Henüz bir öğe yok. İlk öğeyi ekleyin!</p>
+                <p>Henüz bir kitap yok. İlk kitabı ekleyin!</p>
             </div>
         </div>
 
@@ -54,20 +54,20 @@
         <div class="row mt-5 mb-5">
             <div class="col-md-4 mb-4">
                 <div class="card p-4 text-center">
-                    <h4>Hızlı</h4>
-                    <p>Yüksek performans ve hızlı yanıt süresi</p>
+                    <h4>📚 Kolaylık</h4>
+                    <p>Kitaplarınızı hızlı ve kolay yönetin</p>
                 </div>
             </div>
             <div class="col-md-4 mb-4">
                 <div class="card p-4 text-center">
-                    <h4>Güvenli</h4>
-                    <p>Güçlü şifreleme ve veri koruması</p>
+                    <h4>🔒 Güvenli</h4>
+                    <p>Koleksiyonlarınız güvenli şekilde saklanır</p>
                 </div>
             </div>
             <div class="col-md-4 mb-4">
                 <div class="card p-4 text-center">
-                    <h4>Duyarlı</h4>
-                    <p>Tüm cihazlarda sorunsuz çalışır</p>
+                    <h4>📱 Duyarlı</h4>
+                    <p>Tüm cihazlarda mükemmel çalışır</p>
                 </div>
             </div>
         </div>
